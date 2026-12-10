@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N.Naomi Isadola — Portfolio</title>
+  <meta name="description" content="Portfolio of Naomi Isadola Niyonshuti — Digital Creator, Technology Enthusiast, Web Developer." />
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 3D forest background -->
+  <div class="scene" aria-hidden="true">
+    <div class="forest-bg" id="forestBg"></div>
+    <div class="forest-overlay"></div>
+    <div class="fog fog-1"></div>
+    <div class="fog fog-2"></div>
+  </div>
+
+  <!-- Top pill navigation -->
+  <nav class="top-nav" aria-label="Main navigation">
+    <ul class="nav-pill">
+      <li><a href="#home" class="nav-item active" data-section="home"><span class="nav-icon">⌂</span><span class="nav-label">Home</span></a></li>
+      <li><a href="#projects" class="nav-item" data-section="projects"><span class="nav-icon">◧</span><span class="nav-label">Projects</span></a></li>
+      <li><a href="#personal" class="nav-item" data-section="personal"><span class="nav-icon">✦</span><span class="nav-label">Personal</span></a></li>
+      <li><a href="#career" class="nav-item" data-section="career"><span class="nav-icon">▤</span><span class="nav-label">Career</span></a></li>
+      <li><a href="#contact" class="nav-item" data-section="contact"><span class="nav-icon">✉</span><span class="nav-label">Contact</span></a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- ============ HOME ============ -->
+    <section id="home" class="section hero-section">
+      <div class="glass-card hero-card float-slow">
+        <div class="hero-portrait">
+          <img src="assets/Profile.jpg" alt="Portrait of Naomi Isadola Niyonshuti" />
+        </div>
+        <h1 class="hero-name">N.NAOMI ISADOLA</h1>
+        <p class="hero-subtitle">Digital Creator&nbsp;|&nbsp;Technology Enthusiast&nbsp;|&nbsp;Web Developer</p>
+        <a href="#personal" class="pill-btn">See more <span class="btn-arrow">↓</span></a>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="glass-card section-card">
+        <div class="section-head">
+          <div>
+            <p class="section-label">WEBSITES AND BRAND WORK</p>
+            <h2 class="section-title">Projects</h2>
+          </div>
+          <span class="view-all">VIEW ALL (03&nbsp;)</span>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="glass-card project-card">
+            <p class="project-kicker">E-COMMERCE WEBSITE</p>
+            <h3 class="project-title">Highland Bean Roasters</h3>
+            <p class="project-desc">Online store for high-grown East African coffee.</p>
+            <a class="project-link" href="https://highland-bean-roasters.highland-bean-roasters.workers.dev/" target="_blank" rel="noopener noreferrer">Visit site <span class="btn-arrow">↗</span></a>
+            <ul class="tag-list">
+              <li>Web Development</li>
+              <li>E-commerce</li>
+              <li>Responsive</li>
+            </ul>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card">
+            <p class="project-kicker">COMMUNITY PLATFORM</p>
+            <h3 class="project-title">Loropio Rise</h3>
+            <p class="project-desc">A place to learn, build and belong in Turkana County.</p>
+            <a class="project-link" href="https://github.com/naomiisadolaniyonshuti-max/Loropio-Rise" target="_blank" rel="noopener noreferrer">View on GitHub <span class="btn-arrow">↗</span></a>
+            <ul class="tag-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card project-card-wide">
+            <p class="project-kicker">BRAND IDENTITY</p>
+            <h3 class="project-title">Miru Mushrooms</h3>
+            <p class="project-desc">Logo, packaging and posters for a mushroom kitchen in Kigali.</p>
+            <p class="project-note">This brand identity was <strong>AI-made at the client's request</strong> — the client asked for a generative-AI-driven visual identity, which I art-directed and refined into the final logo, packaging and poster system.</p>
+            <div class="miru-gallery" id="miruGallery">
+              <p class="miru-fallback" id="miruFallback">Showcase images load from <code>assets/miru/</code>. Drop your Miru brand images into that folder to display them here.</p>
+            </div>
+            <ul class="tag-list">
+              <li>Brand Identity (AI-Made at Client Request)</li>
+              <li>Packaging</li>
+              <li>Poster Design</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PERSONAL ============ -->
+    <section id="personal" class="section">
+      <div class="glass-card section-card">
+        <div class="section-head">
+          <div>
+            <p class="section-label">ABOUT ME</p>
+            <h2 class="section-title">Personal</h2>
+          </div>
+        </div>
+
+        <p class="bio">I am a creative and motivated individual with a strong interest in digital marketing, writing, and art. I enjoy learning new skills, working with technology, and creating meaningful content. I am driven by growth, resilience, and purpose, and I value teamwork, creativity, and continuous self-development.</p>
+
+        <div class="personal-grid">
+          <div class="glass-card inner-card">
+            <h3 class="inner-title">Skills</h3>
+            <ul class="tag-list">
+              <li>Web Development</li>
+              <li>Graphic Design</li>
+              <li>Digital Marketing</li>
+              <li>Generative AI</li>
+              <li>Writing</li>
+              <li>Google Workspace</li>
+              <li>Cyber Security Basics</li>
+              <li>Mentoring</li>
+            </ul>
+            <h3 class="inner-title">Languages</h3>
+            <ul class="tag-list">
+              <li>English (Fluent)</li>
+            </ul>
+          </div>
+
+          <div class="glass-card inner-card">
+            <h3 class="inner-title">Education</h3>
+            <div class="timeline-item">
+              <p class="timeline-date">SINCE SEP 2025 · IN PROGRESS</p>
+              <p class="timeline-main">Bachelor's degree, Business Administration</p>
+              <p class="timeline-sub">University of the People</p>
+            </div>
+            <div class="timeline-item">
+              <p class="timeline-date">JAN 2015 – JUN 2018</p>
+              <p class="timeline-main">Diploma · B pass</p>
+              <p class="timeline-sub">Collegio Santo Antonio Maria Zaccaria</p>
+            </div>
+          </div>
+
+          <div class="glass-card inner-card">
+            <h3 class="inner-title">Certificates</h3>
+            <div class="timeline-item">
+              <p class="timeline-date">AUG 2024 – FEB 2025</p>
+              <p class="timeline-main">Diploma, Digital Marketing</p>
+              <p class="timeline-sub">Coursera</p>
+            </div>
+            <div class="timeline-item">
+              <p class="timeline-date">FEB – MAR 2025</p>
+              <p class="timeline-main">Certificate, Professional Administration</p>
+              <p class="timeline-sub">LinkedIn Learning</p>
+            </div>
+            <div class="timeline-item">
+              <p class="timeline-date">FEB 2025</p>
+              <p class="timeline-main">Certificate, Basics of Cyber Security</p>
+              <p class="timeline-sub">LinkedIn Learning</p>
+            </div>
+            <div class="timeline-item">
+              <p class="timeline-date">JUN – OCT 2022</p>
+              <p class="timeline-main">Certificate, Leadership</p>
+              <p class="timeline-sub">Dream Academy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CAREER ============ -->
+    <section id="career" class="section">
+      <div class="glass-card section-card">
+        <div class="section-head">
+          <div>
+            <p class="section-label">WORK HISTORY</p>
+            <h2 class="section-title">Career</h2>
+          </div>
+        </div>
+
+        <div class="career-list">
+          <article class="glass-card inner-card career-item">
+            <p class="timeline-date">JUL – NOV 2025</p>
+            <h3 class="timeline-main">Mentor</h3>
+            <p class="timeline-sub">Kakuma Refugee Camp, Kenya · Full time</p>
+            <p class="career-desc">Mentored 20 students in basic digital skills, graphic design, basic cyber security and generative AI, and in building strong profiles on Upwork and other freelancing platforms. They also learnt Google Workspace and communication.</p>
+          </article>
+
+          <article class="glass-card inner-card career-item">
+            <p class="timeline-date">JAN – NOV 2022</p>
+            <h3 class="timeline-main">Facilitator</h3>
+            <p class="timeline-sub">Kakuma Refugee Camp, Kenya · Full time</p>
+            <p class="career-desc">Trained a group of 85 youths in basic computer skills, giving them a foundation that opened a path to further courses built on the same skills.</p>
+          </article>
+
+          <article class="glass-card inner-card career-item">
+            <p class="timeline-date">FEB 2020 – FEB 2021</p>
+            <h3 class="timeline-main">Natural Leader</h3>
+            <p class="timeline-sub">Uganda · Full time</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="glass-card section-card">
+        <div class="section-head">
+          <div>
+            <p class="section-label">GET IN TOUCH</p>
+            <h2 class="section-title">Contact</h2>
+          </div>
+        </div>
+
+        <div class="contact-rows">
+          <a class="contact-row" href="mailto:naomiisadolaniyonshuti@gmail.com">
+            <span class="contact-key">EMAIL</span>
+            <span class="contact-value">naomiisadolaniyonshuti@gmail.com</span>
+            <span class="contact-arrow">↗</span>
+          </a>
+          <a class="contact-row" href="tel:+254707698801">
+            <span class="contact-key">PHONE</span>
+            <span class="contact-value">+254 707 698 801</span>
+            <span class="contact-arrow">↗</span>
+          </a>
+          <a class="contact-row" href="https://www.linkedin.com/in/naomi-isadola" target="_blank" rel="noopener noreferrer">
+            <span class="contact-key">LINKEDIN</span>
+            <span class="contact-value">in/naomi-isadola</span>
+            <span class="contact-arrow">↗</span>
+          </a>
+          <a class="contact-row" href="https://github.com/naomiisadolaniyonshuti-max" target="_blank" rel="noopener noreferrer">
+            <span class="contact-key">GITHUB</span>
+            <span class="contact-value">naomiisadolaniyonshuti-max</span>
+            <span class="contact-arrow">↗</span>
+          </a>
+        </div>
+
+        <div class="glass-card inner-card notes-card">
+          <h3 class="inner-title">NOTES</h3>
+          <p class="notes-label">About me</p>
+          <p class="notes-text">I am a creative and motivated individual with a strong interest in digital marketing, writing, and art. I enjoy learning new skills, working with technology, and creating meaningful content. I am driven by growth, resilience, and purpose, and I value teamwork, creativity, and continuous self-development.</p>
+          <p class="notes-sign">— Naomi</p>
+          <div class="quick-links">
+            <a class="pill-btn pill-btn-small" href="https://www.linkedin.com/in/naomi-isadola" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="pill-btn pill-btn-small" href="mailto:naomiisadolaniyonshuti@gmail.com">Email</a>
+            <a class="pill-btn pill-btn-small" href="https://github.com/naomiisadolaniyonshuti-max" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pill-btn pill-btn-small" href="tel:+254707698801">Phone</a>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <p>© 2026 Naomi Isadola Niyonshuti · Built with HTML, CSS &amp; vanilla JavaScript</p>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
